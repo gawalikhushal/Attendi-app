@@ -1,0 +1,4 @@
+after connect -
+open the cmd in folder and run  :
+
+& "C:\Users\gawal\AppData\Local\Android\Sdk\platform-tools\adb.exe" install -r "d:\Projects\Attendi -Student Attendance Analysis system\Attendi APP\app\build\outputs\apk\debug\app-debug.apk"

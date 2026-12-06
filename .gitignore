@@ -1,0 +1,27 @@
+﻿# Android / Gradle
+.gradle/
+**/.gradle/
+**/build/
+**/.kotlin/
+local.properties
+
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local database - exclude if it contains real student data
+backend/attendi_central.db

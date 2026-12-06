@@ -1,0 +1,14 @@
+# Python virtual environment & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & local backups
+.env
+.env.*
+attendi_central_backup.db
+
+# Generated runtime Excel exports (optional)
+*.tmp
